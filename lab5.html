@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Завдання 1</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f0f0f0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 80%;
+      height: 300px;
+      background-color: lightgray;
+      border: 2px solid #333;
+    }
+
+    .item {
+      margin: 10px;
+      padding: 20px;
+      background-color: skyblue;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .item1 {
+      flex-basis: 100px;
+      flex-grow: 1;
+    }
+    .item2 {
+      flex-basis: 150px;
+      flex-grow: 2;
+    }
+    .item3 {
+      flex-basis: 200px;
+      flex-grow: 3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="item item1">Елемент 1</div>
+    <div class="item item2">Елемент 2</div>
+    <div class="item item3">Елемент 3</div>
+  </div>
+</body>
+</html>
